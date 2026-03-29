@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Services - Our Company</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li>
+          <a href="/" class="<%= page === 'home' ? 'active' : '' %>">Home</a>
+        </li>
+        <li>
+          <a href="/services" class="<%= page === 'services' ? 'active' : '' %>"
+            >Our Services</a
+          >
+        </li>
+        <li>
+          <a href="/contact" class="<%= page === 'contact' ? 'active' : '' %>"
+            >Contact Us</a
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <div class="content">
+        <h1>Our Services</h1>
+        <p>
+          We offer a comprehensive range of services designed to meet your
+          business needs.
+        </p>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <h3>Web Development</h3>
+            <p>
+              Custom web applications built with modern technologies and best
+              practices.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3>Consulting</h3>
+            <p>
+              Expert advice to help you make informed decisions about your
+              technology stack.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3>Design Services</h3>
+            <p>
+              Beautiful, user-friendly designs that enhance your brand and
+              engage users.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3>Support & Maintenance</h3>
+            <p>
+              Ongoing support to keep your systems running smoothly and
+              efficiently.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3>Cloud Solutions</h3>
+            <p>
+              Scalable cloud infrastructure to power your growing business
+              needs.
+            </p>
+          </div>
+
+          <div class="service-card">
+            <h3>Training</h3>
+            <p>
+              Comprehensive training programs to upskill your team on latest
+              technologies.
+            </p>
+          </div>
+        </div>
+
+        <p style="margin-top: 2rem">
+          Interested in learning more? Contact us to discuss how we can help
+          your business.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

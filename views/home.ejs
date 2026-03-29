@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home - Our Company</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li>
+          <a href="/" class="<%= page === 'home' ? 'active' : '' %>">Home</a>
+        </li>
+        <li>
+          <a href="/services" class="<%= page === 'services' ? 'active' : '' %>"
+            >Our Services</a
+          >
+        </li>
+        <li>
+          <a href="/contact" class="<%= page === 'contact' ? 'active' : '' %>"
+            >Contact Us</a
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <div class="content">
+        <h1>Welcome to Our Company</h1>
+        <p>
+          We're glad you're here during our working hours! Our team is dedicated
+          to providing exceptional services and solutions tailored to your
+          needs.
+        </p>
+
+        <h2>About Us</h2>
+        <p>
+          With years of experience in the industry, we've built a reputation for
+          excellence and reliability. Our mission is to deliver innovative
+          solutions that help businesses thrive in today's competitive
+          landscape.
+        </p>
+
+        <h2>Why Choose Us?</h2>
+        <p>✓ Professional and experienced team</p>
+        <p>✓ Customer-focused approach</p>
+        <p>✓ Quality guaranteed services</p>
+        <p>✓ Available during business hours for your convenience</p>
+
+        <p style="margin-top: 2rem">
+          Explore our services or get in touch with us to learn how we can help
+          your business succeed.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

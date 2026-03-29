@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Our Company</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <li>
+          <a href="/" class="<%= page === 'home' ? 'active' : '' %>">Home</a>
+        </li>
+        <li>
+          <a href="/services" class="<%= page === 'services' ? 'active' : '' %>"
+            >Our Services</a
+          >
+        </li>
+        <li>
+          <a href="/contact" class="<%= page === 'contact' ? 'active' : '' %>"
+            >Contact Us</a
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <div class="content">
+        <h1>Contact Us</h1>
+        <p>
+          We'd love to hear from you! Reach out during our working hours and
+          we'll get back to you as soon as possible.
+        </p>
+
+        <div class="contact-form">
+          <form action="/contact" method="POST">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+
+            <button type="submit">Send Message</button>
+          </form>
+        </div>
+
+        <h2>Business Hours</h2>
+        <div class="info-box">
+          <p><strong>Monday - Friday:</strong> 9:00 AM - 5:00 PM</p>
+          <p><strong>Saturday - Sunday:</strong> Closed</p>
+        </div>
+
+        <h2>Other Ways to Reach Us</h2>
+        <p>📧 Email: info@ourcompany.com</p>
+        <p>📞 Phone: (555) 123-4567</p>
+        <p>📍 Address: 123 Business St, Suite 100, City, State 12345</p>
+      </div>
+    </div>
+  </body>
+</html>
